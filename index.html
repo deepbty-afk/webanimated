@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage & Identity | The Boro Showcase</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader"><div class="spinner"></div></div>
+
+    <nav id="navbar" class="solid-nav">
+        <div class="logo">Roots &amp; Heritage</div>
+        <ul class="nav-links">
+            <li><button class="tab-link active" data-tab="home">Home</button></li>
+            <li><button class="tab-link" data-tab="about">Identity</button></li>
+            <li><button class="tab-link" data-tab="culture">Culture</button></li>
+            <li><button class="tab-link" data-tab="gallery">Gallery</button></li>
+            <li><button class="tab-link" data-tab="contact">Contact</button></li>
+        </ul>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+    </nav>
+
+    <main id="tab-container">
+
+        <div id="home" class="tab-pane active">
+            <header class="hero" style="background: url('background.jpeg') center/cover no-repeat;">
+                <div class="hero-overlay animated-overlay"></div>
+                <canvas id="lightning-canvas" class="lightning-canvas"></canvas>
+                <div id="rain-container"></div>
+                <div class="hero-content dynamic-content">
+                    <h1>THE BORO</h1>
+                    <p>Discover the vibrant history, lifestyle, and spirit of our community.</p>
+                    <button class="btn tab-link pulse-btn" data-tab="about">Explore Our Heritage</button>
+                </div>
+            </header>
+        </div>
+
+        <div id="about" class="tab-pane">
+            <section class="section-padding identity-section">
+                <canvas id="identity-canvas" class="bg-canvas"></canvas>
+                <div class="identity-vignette tab-vignette"></div>
+                <div class="container z-content">
+                    <div class="split-layout">
+                        <div class="text-content glass-card">
+                            <h2>Our Identity &amp; History</h2>
+                            <div class="divider"></div>
+                            <p>Rooted in the ancient landscapes, our tribe's history spans centuries. We are the guardians of the forests and rivers, preserving a way of life that honors the balance of nature. Our history is not just written; it is sung in our folklore and woven into our garments.</p>
+                            <p>Through generations, we have maintained our distinct language, spiritual practices, and communal values against the tides of modernity.</p>
+                        </div>
+                        <div class="image-content">
+                            <img src="dimapur.jpeg" alt="Tribal Elders">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="culture" class="tab-pane">
+            <section class="section-padding culture-section">
+                <canvas id="culture-canvas" class="bg-canvas"></canvas>
+                <div class="culture-vignette tab-vignette"></div>
+                <div class="container z-content">
+                    <div class="text-center">
+                        <h2 class="culture-heading">Culture &amp; Lifestyle</h2>
+                        <div class="divider center"></div>
+                        <p class="culture-sub">Explore the rich tapestry of our daily lives, traditions, and celebrations.</p>
+                    </div>
+                    <div class="sub-nav">
+                        <button class="sub-tab-link active" data-subtab="wear">Traditional Wear</button>
+                        <button class="sub-tab-link" data-subtab="food">Food &amp; Dishes</button>
+                        <button class="sub-tab-link" data-subtab="festivals">Festivals</button>
+                        <button class="sub-tab-link" data-subtab="instruments">Instruments</button>
+                    </div>
+                    <div class="sub-tab-container">
+                        <div id="wear" class="sub-tab-pane active">
+                            <div class="split-layout">
+                                <div class="text-content glass-card dark-glass">
+                                    <h3>Woven History</h3>
+                                    <p>Our traditional garments are more than just clothing; they are a canvas of our identity. Each pattern and color combination signifies different aspects of our life, from marital status and age to spiritual beliefs.</p>
+                                    <p>Using age-old techniques, our artisans hand-weave these textiles using natural dyes extracted from native roots, barks, and berries.</p>
+                                </div>
+                                <div class="image-content"><img src="attire.jpg" alt="Traditional Wear"></div>
+                            </div>
+                        </div>
+                        <div id="food" class="sub-tab-pane">
+                            <div class="split-layout reverse">
+                                <div class="text-content glass-card dark-glass">
+                                    <h3>Gifts of the Earth</h3>
+                                    <p>Our culinary heritage is deeply tied to the seasons and the forest. We rely on foraged herbs, indigenous grains, and sustainable hunting and gathering practices.</p>
+                                    <p>Meals are traditionally slow-cooked in earthen pots over open wood fires, infusing the food with a distinct, smoky flavor that nourishes both the body and the soul.</p>
+                                </div>
+                                <div class="image-content"><img src="food.png" alt="Traditional Food"></div>
+                            </div>
+                        </div>
+                        <div id="festivals" class="sub-tab-pane">
+                            <div class="split-layout">
+                                <div class="text-content glass-card dark-glass">
+                                    <h3>Cycles of Celebration</h3>
+                                    <p>Our calendar is marked by the lunar cycles and agricultural seasons. Festivals are times of immense joy, communal harmony, and spiritual reverence.</p>
+                                    <p>From the sowing of seeds to the great harvest, we celebrate with vibrant communal dances, elaborate feasts, and ceremonies honoring our ancestors and earth deities.</p>
+                                </div>
+                                <div class="image-content"><img src="bwisagu.jpeg" alt="Festivals"></div>
+                            </div>
+                        </div>
+                        <div id="instruments" class="sub-tab-pane">
+                            <div class="split-layout reverse">
+                                <div class="text-content glass-card dark-glass">
+                                    <h3>The Sound of Our Souls</h3>
+                                    <p>Music is the heartbeat of our community. Our traditional instruments are crafted directly from nature—using bamboo, animal hide, and hollowed wood.</p>
+                                    <p>The resonant beats of the tribal drum and the haunting melodies of the wooden flute are central to our rituals, used to call upon ancestors, cure ailments, and celebrate life's milestones.</p>
+                                </div>
+                                <div class="image-content"><img src="damju.png" alt="Traditional Instruments"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="gallery" class="tab-pane">
+            <section class="section-padding gallery-section">
+                <canvas id="gallery-canvas" class="bg-canvas"></canvas>
+                <div class="gallery-vignette tab-vignette"></div>
+                
+                <div class="container text-center z-content">
+                    <h2>Visual Heritage</h2>
+                    <div class="divider center"></div>
+                    <div class="gallery-grid">
+                        <img src="gall1t.jpg" alt="Gallery Image 1">
+                        <img src="bodofa.jpeg" alt="Gallery Image 2">
+                        <img src="dahal.jpg" alt="Gallery Image 3">
+                        <img src="GI tagged.jpeg" alt="Gallery Image 4">
+                    </div>
+                    <h3 style="margin-top:3rem;">Documentary Shorts</h3>
+                    <div class="video-container">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/CezNHhJBvzc?si=lBgqRdJhsb9KRm2e"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="contact" class="tab-pane">
+            <section class="contact-section">
+                <canvas id="contact-canvas" class="bg-canvas"></canvas>
+
+                <div class="video-wrapper">
+                    <video id="bg-video" loop playsinline muted>
+                        <source src="myvde.MP4" type="video/mp4">
+                    </video>
+                    <button id="mute-toggle" class="mute-toggle">🔇 Unmute</button>
+                </div>
+
+                <div class="contact-content z-content">
+                    <h2>Roots &amp; Heritage</h2>
+                    <p>Preserving the past, inspiring the future.</p>
+                    <h4>Connect With Us</h4>
+                    <p style="margin-bottom:5px;">Email: barhungkabasumatary144@gmail.com</p>
+                    <div class="social-icons">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">YT</a>
+                    </div>
+                </div>
+
+                <div class="contact-footer z-content">
+                    <p>© 2026 Roots &amp; Heritage. Designed with cultural respect.</p>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
